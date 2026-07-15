@@ -76,19 +76,19 @@ Dockerized PHP + MySQL Application
 
 ### Jenkins Dashboard
 
-(Add Screenshot)
+![Jenkins Dashboard](screenshots/Jenkins-Dashboard.png)
 
 ### Successful Pipeline
 
-(Add Screenshot)
+![Jenkins Dashboard](screenshots/Pipeline-Build.png)
 
 ### Running Docker Containers
 
-(Add Screenshot)
+![Jenkins Dashboard](screenshots/docker-running.png)
 
 ### Build History
 
-(Add Screenshot)
+![Jenkins Dashboard](screenshots/console-output.png)
 
 ---
 
