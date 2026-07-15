@@ -1,0 +1,108 @@
+# 🚀 Automated CI/CD Pipeline using Jenkins & Docker
+
+## 📌 Overview
+
+This project demonstrates a complete CI/CD workflow using Jenkins and Docker.
+
+A Dockerized PHP-MySQL application is integrated with GitHub, allowing Jenkins to automatically fetch the latest source code, verify the Docker environment, build the application, and automate deployment tasks.
+
+---
+
+## 🏗 Architecture
+
+```
+Developer
+    │
+git push
+    │
+    ▼
+GitHub Repository
+    │
+    ▼
+Jenkins Pipeline
+    │
+    ├── Checkout Source Code
+    ├── Verify Docker Environment
+    ├── Build Docker Image
+    ├── Deploy Application
+    └── Verify Deployment
+    │
+    ▼
+Dockerized PHP + MySQL Application
+```
+
+---
+
+## ✨ Features
+
+- Jenkins Declarative Pipeline
+- GitHub Integration
+- Docker CLI Integration
+- Automated Source Code Checkout
+- Docker Image Build
+- Docker Container Deployment
+- Docker Environment Verification
+- Custom Jenkins Docker Image
+- CI/CD Workflow Automation
+
+---
+
+## 🛠 Tech Stack
+
+- Jenkins
+- Docker
+- Docker Compose
+- Git
+- GitHub
+- PHP
+- MySQL
+- Apache
+- Linux
+- Shell Scripting
+
+---
+
+## 📂 Pipeline Stages
+
+- Checkout Code
+- Verify Docker Installation
+- Build Docker Image
+- Deploy Application
+- Verify Running Containers
+
+---
+
+## 📷 Screenshots
+
+### Jenkins Dashboard
+
+(Add Screenshot)
+
+### Successful Pipeline
+
+(Add Screenshot)
+
+### Running Docker Containers
+
+(Add Screenshot)
+
+### Build History
+
+(Add Screenshot)
+
+---
+
+## 📈 Learning Outcomes
+
+- Built a complete Jenkins CI/CD Pipeline
+- Integrated Jenkins with GitHub
+- Automated Docker-based application deployment
+- Customized Jenkins Docker Image
+- Solved Docker permission issues within Jenkins
+- Implemented deployment verification using Docker
+
+---
+
+## 👨‍💻 Author
+
+**Bhoomi Shivalkar**
